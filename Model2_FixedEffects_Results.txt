@@ -1,0 +1,37 @@
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                    CO2   R-squared:                        0.6996
+Estimator:                   PanelOLS   R-squared (Between):              0.7923
+No. Observations:                 367   R-squared (Within):               0.6996
+Date:                Fri, May 22 2026   R-squared (Overall):              0.7731
+Time:                        20:27:27   Log-likelihood                   -252.99
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      124.59
+Entities:                          40   P-value                           0.0000
+Avg Obs:                       9.1750   Distribution:                   F(6,321)
+Min Obs:                       1.0000                                           
+Max Obs:                       12.000   F-statistic (robust):             51.003
+                                        P-value                           0.0000
+Time periods:                      12   Distribution:                   F(6,321)
+Avg Obs:                       30.583                                           
+Min Obs:                       28.000                                           
+Max Obs:                       33.000                                           
+                                                                                
+                               Parameter Estimates                                
+==================================================================================
+                Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+----------------------------------------------------------------------------------
+const             -0.1253     1.3027    -0.0962     0.9234     -2.6882      2.4375
+Internet          -0.0102     0.0027    -3.8213     0.0002     -0.0154     -0.0049
+RD_Expenditure    -0.0945     0.2226    -0.4244     0.6715     -0.5323      0.3434
+Energy_Use         0.0025     0.0003     8.9467     0.0000      0.0020      0.0031
+Renewables        -0.0811     0.0180    -4.5021     0.0000     -0.1165     -0.0457
+Urbanization       0.0199     0.0153     1.2991     0.1948     -0.0102      0.0501
+Industry           0.0275     0.0285     0.9643     0.3356     -0.0286      0.0836
+==================================================================================
+
+F-test for Poolability: 135.99
+P-value: 0.0000
+Distribution: F(39,321)
+
+Included effects: Entity

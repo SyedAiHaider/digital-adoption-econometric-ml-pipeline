@@ -1,0 +1,36 @@
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:           Productivity   R-squared:                        0.2710
+Estimator:                   PanelOLS   R-squared (Between):              0.3477
+No. Observations:                 389   R-squared (Within):               0.2710
+Date:                Fri, May 22 2026   R-squared (Overall):              0.3326
+Time:                        20:27:23   Log-likelihood                   -3709.2
+Cov. Estimator:                Robust                                           
+                                        F-statistic:                      25.573
+Entities:                          40   P-value                           0.0000
+Avg Obs:                       9.7250   Distribution:                   F(5,344)
+Min Obs:                       1.0000                                           
+Max Obs:                       13.000   F-statistic (robust):             17.655
+                                        P-value                           0.0000
+Time periods:                      13   Distribution:                   F(5,344)
+Avg Obs:                       29.923                                           
+Min Obs:                       25.000                                           
+Max Obs:                       33.000                                           
+                                                                                
+                               Parameter Estimates                                
+==================================================================================
+                Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+----------------------------------------------------------------------------------
+const           5.443e+04     5723.5     9.5101     0.0000   4.317e+04   6.569e+04
+Internet           168.31     19.256     8.7408     0.0000      130.44      206.19
+RD_Expenditure     2255.0     1400.8     1.6097     0.1084     -500.28      5010.2
+Energy_Use         1.7866     1.1550     1.5469     0.1228     -0.4850      4.0583
+Industry           18.525     105.64     0.1754     0.8609     -189.25      226.30
+Trade              19.836     24.329     0.8153     0.4155     -28.016      67.689
+==================================================================================
+
+F-test for Poolability: 184.60
+P-value: 0.0000
+Distribution: F(39,344)
+
+Included effects: Entity
